@@ -1,0 +1,1 @@
+Voor deze opdracht ontwerpen en maken we in een groepje een interface waar gebruikers blij van worden. We leren zo hoe we met een team een interactieve website kunnen ontwerpen en maken.
