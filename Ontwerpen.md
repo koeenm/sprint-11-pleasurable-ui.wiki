@@ -12,6 +12,7 @@ In het kort houd dat in dat we er van moeten uit gaan dat we bijvoorbeeld 100 in
 
 <img width=600 src="https://github.com/koeenm/sprint-11-pleasurable-ui/assets/144009715/d72fe6de-2935-4fcb-a4a8-a88eeb6b790c">
 
-Ik wil door middel van een < a > element het filter menu laten openen. Met een deep link.
+Ik wil door middel van een < a > element het filter menu laten openen. Met een deep link. a:target
 
 https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML/Creating_hyperlinks
+https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a?retiredLocale=nl
