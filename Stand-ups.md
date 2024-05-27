@@ -137,3 +137,20 @@ Wat moet er nog gedaan worden?
 De samenwerking gaat goed, we overleggen vaak samen in de teamschat en helpen elkaar met vragen.
 Wat kan er beter?
 We moeten het project board duidelijker verdelen en assignen. Ook gaan we hem beter invullen, want nog niet alles staat er in
+
+## Stand up 3
+Wat heb je gedaan?
+
+Koen: Ik ben begonnen met de JavaScript deeltaak, maar ik ben nog niet met de leertaak bezig geweest.
+Ryan: Ik ben nu bezig met de placeholder voor images, voor de leertaak ben ik nu daar mee bezig.
+Eef: Ik heb aan de loading state gewerkt, server.js refactored met wat bugfixes, en de contact pagina gemaakt.
+
+### Wat ga je nog doen?
+
+Koen: Ik ga mijn best doen om de loading states op knoppen te doen.
+Ryan: Voor de deeltaak kijk ik wat ik kan doen zodat het in de leertaak past.
+Eef: Ik ga de over ons pagina maken, werken aan de deeltaak, en dit hopelijk in de leertaak toepassen.
+Loop je ergens vast?
+Koen: Ja, bij de pull requests, maar dit doen we vrijdag samen.
+Ryan: Nee.
+Eef: Neee!
