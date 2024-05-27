@@ -150,7 +150,9 @@ Eef: Ik heb aan de loading state gewerkt, server.js refactored met wat bugfixes,
 Koen: Ik ga mijn best doen om de loading states op knoppen te doen.
 Ryan: Voor de deeltaak kijk ik wat ik kan doen zodat het in de leertaak past.
 Eef: Ik ga de over ons pagina maken, werken aan de deeltaak, en dit hopelijk in de leertaak toepassen.
-Loop je ergens vast?
+
+### Loop je ergens vast?
+
 Koen: Ja, bij de pull requests, maar dit doen we vrijdag samen.
 Ryan: Nee.
 Eef: Neee!
