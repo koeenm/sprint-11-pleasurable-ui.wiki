@@ -7,3 +7,133 @@ Vandaag hebben we uitleg gekregen over feature branches. We hebben met zijn drie
 2. Wat ga je vandaag doen?
 
 We gaan een feature branch aanmaken en daarna werken aan de issues die we hebben neergezet in de project board.
+
+## Code afspraken
+
+Ook hebben we wat algemene code afspraken gemaakt, zodat de code in de basis mooi en logisch blijft.
+Goed gebruik van spaties en witte regels voor overzicht
+
+``` css
+// Zoals het moet
+.main__index--overlay h2 {
+  margin: 0.2em 0;
+}
+
+.main__index--overlay p {
+  font-size: 1em;
+}
+
+// Zoals het niet moet
+.main__index--overlay h2{
+  margin: 0.2em 0;
+}
+.main__index--overlay p{
+  font-size: 1em;
+}
+```
+
+* Bij JavaScript code moet altijd een comment met uitleg
+
+``` js
+// Zoals het moet
+// Laat het laad element zien als JavaScript het doet
+  loadingElements.forEach(function (loadingElement) {
+    loadingElement.style.display = "block";
+  });
+
+  // Haal het laad element weg wanneer de DOM content geladen is
+  loadingElements.forEach(function (loadingElement) {
+    loadingElement.style.display = "none";
+  });
+
+// Zoals het niet moet
+  loadingElements.forEach(function (loadingElement) {
+    loadingElement.style.display = "block";
+  });
+
+  loadingElements.forEach(function (loadingElement) {
+    loadingElement.style.display = "none";
+  });
+```
+
+* Code formatting door middel van 2 space indents
+
+``` html
+// Zoals het moet
+      <nav class="navigation__pc">
+        <ul class="navigation__pc--list">
+          <li><a class="menu__item" href="#">Over ons</a></li>
+          <li><a class="menu__item" href="/overzicht">Overzicht</a></li>
+          <li><a class="menu__item" href="/faq">FAQ</a></li>
+          <li><a class="menu__item" href="#">Contact</a></li>
+        </ul>
+      </nav>
+
+// Zoals het niet moet
+      <nav class="navigation__pc">
+      <ul class="navigation__pc--list">
+            <li><a class="menu__item" href="#">Over ons</a></li>
+            <li><a class="menu__item" href="/overzicht">Overzicht</a></li>
+            <li><a class="menu__item" href="/faq">FAQ</a></li>
+            <li><a class="menu__item" href="#">Contact</a></li>
+      </ul>
+      </nav>
+```
+
+* Class naming
+
+``` html
+// Zoals het moet
+.block__element--modifier
+
+// Bijvoorbeeld
+.service__info
+.service__info--active
+// etc.
+
+// Zoals het niet moet
+.random-naam
+
+// Bijvoorbeeld
+.item
+.item-ding
+// etc.
+```
+
+# Stand up 2
+## Wat heb je gedaan?
+
+Koen: Ik heb ook view transitions toegevoegd.
+Ryan: Ik heb het formulier aangepast.
+Eef: Ik view transitions toegevoegd, en geprobeerd de loading state te doen op de like maar dit is (nog) niet gelukt.
+Wat ga je nog doen?
+
+Koen: Ik ga verder met de andere feature issues.
+Ryan: Ik ga ook verder met de andere feature issues, en misschien nog wat verder op het formulier.
+Eef: Verder met de loading state, en misschien daarna wat werken aan form validation of de contact/over ons pagina maken.
+Loop je ergens vast?
+Koen: Ja met mezelf, maar niet met de code.
+Ryan: Nog niet, maar dat zal vast nog komen.
+Eef: Ja, de loading state. Maar ik heb nog niet àlles geprobeerd, dus ik ga gewoon vrolijk door.
+
+## Sprint Review eerste week
+
+### Wat willen jullie opleveren?
+
+Een complete website voor de Hallen, die alle pagina's heeft die op het UML diagram staan en die zo goed als helemaal werkt, voor zover dit haalbaar is.
+Hoe ver zijn jullie?
+
+Pretty darn close, er missen nog 2 pagina's, deze staan voor komende week op de planning. Ryan en Koen werken verder aan de features die nog wat verbetering nodig hebben, zoals het formulier en de loading state.
+Wat moet er nog gedaan worden?
+
+    De contact en over ons pagina moeten gemaakt worden
+    Een placeholder voor initiatief images die niet laden
+    Een loading state op de like interactie
+    Werkende radio buttons op het formulier
+    Algemene formulier verbteteringen
+
+### Hoe gaat de samenwerking?
+
+De samenwerking gaat goed, we overleggen vaak samen in de teamschat en helpen elkaar met vragen.
+Wat kan er beter?
+We moeten het project board duidelijker verdelen en assignen. Ook gaan we hem beter invullen, want nog niet alles staat er in
